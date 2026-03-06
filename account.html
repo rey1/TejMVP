@@ -1,0 +1,170 @@
+<!-- account.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Page metadata -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Browser tab title -->
+  <title>Account • UTM Communal Table</title>
+
+  <!-- Global stylesheet -->
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <!-- Global app helpers -->
+  <script src="./js/app.js" defer></script>
+</head>
+
+<body class="app-shell" data-page="account">
+  <!-- Top header -->
+  <header class="topbar topbar--solid">
+    <div class="topbar__inner">
+      <!-- Brand label -->
+      <div class="brand">UTM Communal Table</div>
+
+      <!-- Top navigation -->
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="./">Home</a>
+        <a class="nav__link" href="./demo.html">Project Demo</a>
+        <a class="nav__link" href="./about.html">About Us</a>
+
+        <!-- Cart link and badge -->
+        <a class="nav__icon" id="cartBtn" href="./cart.html" aria-label="Cart">
+          🛒 <span id="cartCount" aria-label="Items in cart">(0)</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main page layout -->
+  <main class="board">
+    <!-- Left sidebar -->
+    <aside class="board__side">
+      <!-- Quick action -->
+      <a class="side-link side-link--top" href="./submit.html">
+        <span class="side-ic">✎</span>
+        <span>Create Post</span>
+      </a>
+
+      <!-- Sidebar navigation -->
+      <nav class="side-nav2" aria-label="App navigation">
+        <a class="side-link" href="./demo.html">
+          <span class="side-ic">⌂</span><span>Home</span>
+        </a>
+
+        <a class="side-link" href="./claims.html">
+          <span class="side-ic">☐</span><span>Claims</span>
+        </a>
+
+      
+
+        <a class="side-link" href="./impact.html">
+          <span class="side-ic">🏆</span><span>Impact</span>
+        </a>
+
+        <!-- Active page -->
+        <a class="side-link side-link--active" href="./account.html">
+          <span class="side-ic">👤</span><span>Account</span>
+        </a>
+
+        <!-- Logout link -->
+        <a class="side-link" href="./" data-logout>
+          <span class="side-ic">⤴</span><span>Logout</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <section class="board__main">
+      <!-- Page header -->
+      <div class="account-header">
+        <div>
+          <h2 class="account-title">Account</h2>
+          <p class="account-sub">Manage your profile and preferences</p>
+        </div>
+      </div>
+
+      <!-- Profile panel -->
+      <section class="panel account-panel-center" aria-label="Profile panel">
+        <div class="profile-row">
+          <!-- Avatar initials -->
+          <div class="avatar" id="avatar" aria-label="Avatar">U</div>
+
+          <div>
+            <!-- Name and email -->
+            <p class="profile-name" id="profileName">User</p>
+
+            <div class="profile-meta">
+              <div id="profileEmail">—</div>
+              <div id="profileLocation">Toronto, ON</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section title -->
+        <h3 class="panel-title">Profile details</h3>
+
+        <!-- Editable form fields -->
+        <div class="field-grid">
+          <div class="row-2">
+            <div class="field">
+              <label for="first">First name</label>
+              <input id="first" type="text" value="" />
+            </div>
+
+            <div class="field">
+              <label for="last">Last name</label>
+              <input id="last" type="text" value="" />
+            </div>
+          </div>
+
+          <div class="field field--email-pad">
+            <label for="email">Email</label>
+            <input id="email" type="email" value="" />
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="postal">Postal code</label>
+              <input id="postal" type="text" value="" />
+            </div>
+
+            <div class="field">
+              <label for="role">Role</label>
+              <select id="role">
+                <option selected>Student</option>
+                <option>Staff</option>
+                <option>Donor</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Form actions -->
+          <div class="actions">
+            <button class="btn" id="saveBtn" type="button">Save changes</button>
+            <button class="btn" id="pwdBtn" type="button">Change password</button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a href="./">Home</a>
+        <span class="site-footer__dot">·</span>
+        <a href="./demo.html">Demo</a>
+        <span class="site-footer__dot">·</span>
+        <a href="./about.html">About</a>
+      </nav>
+
+      <div class="site-footer__names">
+        Tej Sethi&nbsp;&nbsp;&nbsp;Ethan Welch&nbsp;&nbsp;&nbsp;Prajna Pendharkar
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
